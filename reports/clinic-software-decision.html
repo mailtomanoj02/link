@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clinic software decision</title>
+<meta name="claude:search" content="A decision report comparing clinic management software options and two custom-build quotes for a new outpatient multi-specialty centre in Chennai, India. It shows five-year cost bars, ranked options, a feature-fit matrix and an ABDM and NABH status table. It also gives website integration endpoints, a counter-offer for the custom quotes, a contract checklist and a 30-day plan.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#e9edf1);--muted:light-dark(#55606c,#a3adb8);--line:light-dark(#dfe4e9,#2b343d);--soft:light-dark(#f3f5f7,#182028);--slate:light-dark(#5b6b7c,#8fa0b2);--ext:light-dark(#c3ccd5,#3d4a57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+section,header,footer{max-width:1240px;margin-inline:auto}
+.alt{background:var(--soft)}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:700;margin:0 0 16px;max-width:22ch;letter-spacing:-.01em}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;font-weight:700;margin:0 0 14px;max-width:30ch}
+h3{font-size:18px;line-height:1.3;font-weight:700;margin:28px 0 8px}
+p,li{max-width:70ch}
+p{margin:0 0 14px}
+a{color:inherit;text-underline-offset:3px}
+small,.note{font-size:13px;color:var(--muted)}
+.note{max-width:80ch}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:20px;white-space:nowrap;padding:14px max(5vw,16px);font-size:14px;font-weight:600}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+figure{margin:24px 0 0}
+figcaption{font-weight:700;margin-bottom:14px}
+.row{display:grid;grid-template-columns:minmax(150px,230px) 1fr minmax(120px,150px);gap:6px 16px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.row b{display:block;font-weight:700}
+.track{height:22px;position:relative;background:var(--soft);border-radius:3px}
+.track i{position:absolute;inset:0 auto 0 0;border-radius:3px;min-width:3px;background:var(--slate)}
+.track i.ext{background:var(--ext)}
+.track i.q{background:var(--ink)}
+.val{font-weight:700;text-align:right}
+@media(max-width:600px){.row{grid-template-columns:1fr auto}.row>div:first-child{grid-column:1/-1}.track{height:16px}}
+.finding{display:grid;grid-template-columns:auto 1fr;gap:16px 32px;align-items:center;margin-top:32px}
+.key{background:#ffd84a;color:#101418;font-weight:700;font-size:clamp(34px,6vw,60px);line-height:1;padding:.22em .32em;border-radius:6px;white-space:nowrap}
+@media(max-width:700px){.finding{grid-template-columns:1fr;justify-items:start}}
+.do{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.do div{border:1px solid var(--line);border-radius:8px;padding:16px}
+.do b{display:block;margin-bottom:4px}
+@media(max-width:800px){.do{grid-template-columns:1fr}}
+.tw{overflow-x:auto;margin:14px 0 10px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:600}
+td:first-child{font-weight:600}
+@media(min-width:601px){.wide{min-width:820px}}
+@media(max-width:600px){.stack tr{border-bottom:1px solid var(--line)}.stack td::before{color:var(--muted);font-weight:400}}
+.g{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 9px;white-space:nowrap;font-weight:600}
+.code{position:relative;margin:16px 0}
+pre{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:48px 16px 16px;margin:0;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+button{position:absolute;top:10px;right:10px;font:600 14px Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--slate);border-radius:6px;padding:6px 14px;cursor:pointer}
+blockquote{margin:16px 0;padding:16px 20px;border:1px solid var(--line);border-radius:8px;max-width:76ch;background:var(--bg)}
+ul{padding-left:20px;margin:0 0 14px}
+li{margin-bottom:6px}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 40px}
+@media(max-width:800px){.cols{grid-template-columns:1fr}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="scroll">
+<a href="#verdict">Verdict</a><a href="#options">Ranked options</a><a href="#fit">Feature fit</a><a href="#abdm">ABDM and NABH</a><a href="#quotes">Quote critique</a><a href="#website">Website integration</a><a href="#counter">Counter-offer</a><a href="#contract">Contract checklist</a><a href="#plan">30-day plan</a><a href="#sources">Sources and caveats</a>
+</nav>
+
+<div class="band" id="verdict"><header>
+<h1>Decline the ₹20 lakh build and rent proven clinic software</h1>
+<p>For a bedless multi-specialty outpatient centre in Anna Nagar, Chennai, seeing 15–20 patients a day. Recommended: Eka Care Clinic Pro first, MocDoc second, with the hospital website connected to it by the web developer.</p>
+
+<figure>
+<figcaption>Five-year cost, ₹ lakh, before GST. Pale bar ends show the range where a price is uncertain.</figcaption>
+<div id="chart"></div>
+<p class="note" style="margin-top:12px">Excludes WhatsApp message charges, payment-gateway fees and hardware for every option, and assumes today's prices hold. Quote figures are confirmed from the client's quote documents. Vendor prices are snippet-grade (read from search summaries of vendor or listing pages, not the pages themselves) and must be reconfirmed by written quote. With the missing maintenance and modules added, Quote A comes to about ₹50–55 lakh and Quote B to about ₹17–22 lakh (estimates), which is beyond what the bars show.</p>
+</figure>
+
+<div class="finding">
+<div class="key">6 to 7 times</div>
+<p style="margin:0"><b>Quote A (Gratsys) is too expensive.</b> At ₹36.6 lakh over five years it costs six to seven times Eka Care Clinic Pro (about ₹5.0–6.1 lakh), and its written scope still omits billing, pharmacy stock, ABDM, source-code ownership and application maintenance. Quote B is fairly priced at ₹11.9 lakh, but it is an appointment, patient-database and billing system with no clinical records, prescriptions, lab, pharmacy or queue.</p>
+</div>
+
+<div class="do">
+<div><b>Pause both custom quotes</b>Request written quotes from Eka Care and MocDoc, and one from Practo for price leverage. Every vendor price here is indicative until it is in writing.</div>
+<div><b>Trial Eka Care first</b>Its slot and booking API was read first-hand, so the website can show live slots and create appointments. Eka advertises a full refund within two weeks.</div>
+<div><b>Switch to MocDoc if</b>Eka does not include API access in Clinic Pro, or pharmacy, lab and GST invoices in-house from day one matter more than the website link.</div>
+</div>
+</header></div>
+
+<div class="band alt" id="options"><section>
+<h2>Eka Care ranks first, MocDoc second, custom builds last</h2>
+<p>No independent data shows which product is "most trusted" for outpatient clinics; every adoption figure is a vendor's own claim, and the analyst surveys that name vendors cover inpatient hospitals. The ranking weighs fit for this centre, evidence of website integration, compliance standing and cost.</p>
+<div class="tw" id="t-options"></div>
+<p class="note">Year 1 and 5-year figures exclude GST. Eka: ₹1,00,000 a year for five doctor licences and 15 staff (₹1,18,000 with GST); the higher figure adds a pharmacy add-on at an unsettled ₹21,999. Clinicea and Marley Health hosting are converted at an assumed ₹85–90 per US dollar. eSushrut@Clinic is ₹599–799 a month for 11 logins, before its three free months.</p>
+<h3>What "trusted" evidence exists</h3>
+<div class="tw" id="t-trust"></div>
+<p class="note">Review samples are tiny and app ratings reflect doctors' phones more than front-desk work. Ask each shortlisted vendor for two or three multi-specialty outpatient customers in Chennai and call them.</p>
+</section></div>
+
+<div class="band" id="fit"><section>
+<h2>MocDoc covers the most features; Eka covers the website best</h2>
+<p>✓ means stated by the vendor or listed in the quote's written scope. Partial means a paid add-on or a limited version. ✗ means absent from the written scope. Unknown means no evidence was found, which is not the same as no.</p>
+<div class="tw" id="t-fit"></div>
+<p class="note">Product entries are snippet-grade except where marked confirmed. Quote entries are confirmed from the quote documents and describe software that does not yet exist. Little feature evidence was found for eSushrut@Clinic, Clinicea or Marley Health, so they are left out. Consultant revenue-share and payout reporting was not evidenced for any product: make it a must-demo item.</p>
+</section></div>
+
+<div class="band alt" id="abdm"><section>
+<h2>ABDM and NABH status favours Eka Care and MocDoc</h2>
+<p>ABDM is voluntary for a private clinic, but software holding milestones M1 (ABHA creation and verification) and M2 (sharing records with consent), and ideally M3 (fetching outside records), is the practical baseline. NABH has certified clinic management software at Basic and Advanced levels since September 2025, valid for two years.</p>
+<div class="tw" id="t-abdm"></div>
+<p class="note">Every entry is snippet-grade: the NHA integrator list and nabh.co pages were not read first-hand, and the list entries carry 2023 dates. Ask each vendor for its current NHA certificate and its NABH certificate number and validity date.</p>
+<h3>Three other rules shape the purchase</h3>
+<ul>
+<li><b>Data protection by about 13 May 2027.</b> The clinic is the data fiduciary and the vendor its processor. Breaches go to the Data Protection Board within 72 hours, and penalties for weak security safeguards reach ₹250 crore.</li>
+<li><b>Two tax treatments in billing.</b> Consultations are GST-exempt; medicines sold to outpatients are taxable goods, mostly at 5%. The pharmacy also needs a Schedule H1 register kept for three years.</li>
+<li><b>Tamil Nadu's own clinic law.</b> The state regulates clinics under its 1997 Act, not the central one. Fees and record-retention rules were not retrieved; confirm them locally.</li>
+</ul>
+</section></div>
+
+<div class="band" id="quotes"><section>
+<h2>Quote A fails four tests; Quote B is not a clinical system</h2>
+<div class="tw" id="t-qa"></div>
+<h3>What each quote adds up to</h3>
+<div class="tw" id="t-qsum"></div>
+<p class="note">Quote A: ₹20 lakh + ₹1 lakh cloud set-up + 12 × ₹26,000 in year one; ₹21 lakh + 60 × ₹26,000 over five years. Quote B: ₹6 lakh + about 11 × ₹10,000 in year one; ₹6 lakh + about 59 × ₹10,000 over five years. "With gaps filled" figures are estimates: maintenance at 15–20% of build cost a year (a planning rule of thumb that is not India-specific) and ABDM work from ₹2 lakh for Quote A; missing modules at the team's own per-module prices for Quote B.</p>
+<h3>Custom builds move compliance and security onto the clinic</h3>
+<p>With vendor-supplied software the vendor registers with ABDM; with custom software the hospital itself must register, and vendor guides estimate six to nine months for a greenfield ABDM build. Quote B's database, Cloudflare D1, is capped at 10 GB per database and offers only EU, US and FedRAMP jurisdictions, with no India option, so the team cannot contractually pin patient records to India at the database level. The documented Indian health-data incidents cluster around small or self-managed set-ups; no confirmed breach surfaced for Practo, Eka Care, HealthPlix or MocDoc, which reflects a limited search and is not proof of none.</p>
+</section></div>
+
+<div class="band alt" id="website"><section>
+<h2>The website books through Eka's API and takes payment through its own Razorpay</h2>
+<p>Confirmed: Eka Care's public developer-documentation repository and its OpenAPI files, read in full on 18 December 2026, document slot availability, appointment creation, cancellation, rescheduling and webhooks.</p>
+<div class="code"><button type="button" id="copy">Copy</button>
+<pre id="endpoints">Eka Care API — confirmed from the public docs repository (18 Dec 2026)
+
+Servers
+  Production   https://api.eka.care
+  Sandbox      https://api.dev.eka.care
+
+Auth
+  Create a client in the Eka Developer Console ("Manage API Credentials")
+  to get client_id and client_secret, then obtain a token from
+  /connect-auth/v1/account/login
+
+Doctors and clinic (for the "Our doctors" pages)
+  GET   /cdr/v1/doctor/                          list doctors
+  GET   /dr/v1/doctor/{doctor_id}                doctor profile
+  GET   /dr/v1/doctor/service/{doctor_id}        doctor's services
+  GET   /dr/v1/business/entities                 clinic and doctor details
+  GET   /dr/v1/business/clinic/{clinic_id}       clinic details
+
+Slots
+  GET   /dr/v1/slots
+        required: doc_id, startTime, endTime (ISO, with Z)
+        optional: cid, bookable_by=patient, mode=in-clinic|tele,
+                  schedule_id, service_id, duration
+        header:   time-zone (defaults to Asia/Kolkata)
+
+Appointments
+  POST  /dr/v1/appointment                       book a slot, returns 201
+        body: appointment_details {start_time (epoch), end_time, mode},
+              patient_details {name, mobile, gender, dob or age},
+              token, partner_appointment_id, partner_meta, notes
+  GET   /dr/v1/appointment/{id}                  appointment details
+  GET   /dr/v1/appointment                       appointments by date
+  PUT   /dr/v1/appointment/{id}/cancel           cancel
+  PUT   /dr/v1/appointment/{id}/reschedule       reschedule
+
+Patients
+  GET   /dr/v1/business/patients/search?mobile=  find by phone
+  POST  /dr/v1/patient                           add a patient
+
+Payment (read-only)
+  GET   /dr/v1/payment/transaction_status/{transaction_id}
+
+Webhooks
+  appointment.created
+  appointment.updated
+  appointment.statuschange
+  receipt_payment.requested                      carries a checkout url
+  receipt created / updated / deleted
+  prescription created
+
+Avoid
+  GET /dr/v1/doctor/{doctor_id}/clinic/{clinic_id}/appointment/slot
+  (marked legacy, to be deprecated)</pre></div>
+<p class="note">The cancel and reschedule paths are written in the research notes in shortened form; check their exact spelling against the spec file before coding.</p>
+<div class="cols">
+<div>
+<h3>Recommended flow</h3>
+<ul>
+<li>The website's backend lists doctors and fetches slots with <code>bookable_by=patient</code>.</li>
+<li>The patient pays the advance through the clinic's own Razorpay checkout (2% fee, 2.36% with GST, no set-up charge).</li>
+<li>The backend confirms payment from Razorpay's server-side webhook, then calls <code>POST /dr/v1/appointment</code> and stores the returned id.</li>
+<li>Appointment webhooks keep the site in step with front-desk changes; <code>@eka-care/webhook-sdk</code> verifies their signatures in Node.</li>
+<li>Call the REST endpoints directly. The <code>@eka-care/eka-care-core</code> package dates from a 2025 hackathon and still uses the legacy slot path.</li>
+</ul>
+</div>
+<div>
+<h3>What Eka does not expose, and what to ask</h3>
+<ul>
+<li>The booking request has no payment fields, so a website payment will not appear automatically as a paid receipt. Pass the Razorpay payment id in <code>partner_meta</code> or <code>notes</code> and reconcile at the front desk, unless Eka confirms another route.</li>
+<li>Are API credentials and these endpoints included in Clinic Pro, or is a separate agreement needed?</li>
+<li>What rate limits or per-call fees apply?</li>
+<li>Can a normal clinic account use the sandbox host?</li>
+<li>Can the website trigger Eka's payment link? No hosted appointment widget was found in the docs.</li>
+</ul>
+</div>
+</div>
+<h3>Other vendors and running costs</h3>
+<p>MocDoc says it offers public APIs for client websites, but no documentation surfaced; ask for the API document. Practo's API is partner-only, so the realistic integration is a widget or a link to the Practo profile. Clinicea documents booking APIs and webhooks, at three to four times Eka's price. Where no API exists, the fallback is an enquiry form sent to reception for manual booking, which causes double bookings as the centre grows.</p>
+<p>WhatsApp reminders come to roughly 2,100 utility messages a month at ₹0.115 each: about ₹240–300 in Meta fees plus a provider plan of ₹1,500–2,800, or ₹2,000–3,500 a month in total (estimate). Google's free "Book Online" button on Search and Maps can point at the clinic's own booking page.</p>
+<p class="note">Engineering judgement, not sourced findings: keep Eka and Razorpay keys on the server, hold a slot for a few minutes during payment, make booking creation idempotent, verify the phone by OTP before showing any existing record, collect minimal data with an unticked consent checkbox, and publish privacy and refund policies.</p>
+</section></div>
+
+<div class="band" id="counter"><section>
+<h2>If the client still wants custom: cut ₹21 lakh to ₹8.5–12 lakh</h2>
+<p>Even fairly negotiated, a custom build costs about three to four times the recommended subscription over five years and carries the ABDM, security and key-person burden. The counter figures are judgement anchored on the cited benchmarks; they are not sourced prices.</p>
+<div class="tw" id="t-counter"></div>
+<h3>A script for Quote A's supplier</h3>
+<blockquote>Thank you for the proposal. For a centre of 15–20 patients a day we have subscription quotes at about ₹1 lakh a year that include queue, WhatsApp and ABDM. To consider a custom build we need the following. First, a one-time price in the ₹8.5–12 lakh range, with billing and GST invoicing and pharmacy stock in scope. Second, the queue and WhatsApp modules repriced against off-the-shelf alternatives, or removed. Third, cloud billed at actual cost with the invoices shared, no development or pre-production charges after go-live, and a single monthly retainer of ₹12,000–15,000 that covers application fixes as well as infrastructure. Fourth, written terms on source-code and IP ownership, ABDM scope and who pays for certification, data location in India, uptime, a 90-day warranty, and a delivery timeline with milestones. Fifth, two live clinical deployments we can call.</blockquote>
+<p class="note">One vendor guide says quoted and finally paid prices for hospital software in India typically differ by 25–40% (a secondary citation), so treat both quotes as opening positions.</p>
+<h3>For Quote B, complete the scope instead of cutting the price</h3>
+<p>Ask for a revised quote that adds consultation records and e-prescription, lab reports, queue and TV display, WhatsApp automation and a payment gateway. At the team's own per-module level of ₹25,000–1,00,000 that adds roughly ₹3–6 lakh, for a one-time total near ₹9–12 lakh (estimate). Require written answers on India data location, backups exported to storage the clinic owns, and a named substitute engineer. A third route gives ownership without a build: Marley Health is open source, so the client would own the database, provided someone accepts the support liability.</p>
+</section></div>
+
+<div class="band alt" id="contract"><section>
+<h2>Thirteen clauses to have in writing before signing</h2>
+<div class="tw" id="t-contract"></div>
+<p class="note">This is not legal advice. Indian counsel should review the final contract.</p>
+<h3>Questions to put to every vendor in the demo</h3>
+<div class="tw" id="t-ask"></div>
+</section></div>
+
+<div class="band" id="plan"><section>
+<h2>Thirty days from quotes on the table to a system in use</h2>
+<div class="tw" id="t-plan"></div>
+<p>If Eka answers no on API access for ordinary customers, switch the lead to MocDoc at day 5 and keep the same plan. If the client insists on custom, use days 1–12 for the counter-offer and still run one SaaS trial in parallel so the comparison is real.</p>
+</section></div>
+
+<div class="band alt" id="sources"><footer>
+<h2>What is confirmed, what is not, and where it came from</h2>
+<div class="tw" id="t-grades"></div>
+<p>Research date: 18 December 2026. Vendor and regulator websites (eka.care, mocdoc.com, healthray.com, practo.com, abdm.gov.in, nabh.co) could not be opened from the research environment, so no pricing page, ABDM list or NABH listing was read in full. <b>Reconfirm every price by written quote before the client decides.</b> The price most likely to move is the licence count for visiting consultants: Eka's plan includes five doctor licences and the cost of a sixth was not found.</p>
+<h3>Main sources</h3>
+<div class="cols" id="src"></div>
+</footer></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const table=(heads,rows,cls='stack')=>`<table class="${cls}"><thead><tr>${heads.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const g=t=>`<span class="g">${t}</span>`;
+
+/* five-year cost, in lakh: [name, grade, low, high, label, isQuote] */
+const max=36.6;
+const cost=[
+['Quote A (Gratsys)','Custom build, as quoted',36.6,36.6,'₹36.6 lakh',1],
+['Quote B (two-person team)','Custom build, as quoted',11.9,11.9,'₹11.9 lakh',1],
+['MocDoc','Estimate; no published price',5,15,'₹5–15 lakh',0],
+['Eka Care Clinic Pro','Snippet-grade vendor price',5.0,6.1,'₹5.0–6.1 lakh',0],
+['Healthray','Snippet-grade; plan labels conflict',1.8,4.8,'₹1.8–4.8 lakh',0],
+['Marley Health','Hosting only; support not priced',1.0,2.2,'₹1.0–2.2 lakh',0],
+['eSushrut@Clinic','Third-party press reports',0.36,0.48,'₹36,000–48,000',0]
+];
+$('chart').innerHTML=cost.map(([n,gr,lo,hi,lab,q])=>`<div class="row"><div><b>${n}</b><small>${gr}</small></div><div class="track">${hi>lo?`<i class="ext" style="width:${(hi/max*100).toFixed(1)}%"></i>`:''}<i class="${q?'q':''}" style="width:${(lo/max*100).toFixed(1)}%"></i></div><div class="val">${lab}</div></div>`).join('');
+
+$('t-options').innerHTML=table(['Rank','Option','Type','Year 1','5 years','Why it sits here'],[
+['1','Eka Care Clinic Pro','Multi-doctor clinic SaaS','₹1.0–1.22 lakh','₹5.0–6.1 lakh','Only product whose slot and booking APIs were read first-hand; queue, WhatsApp, ABDM M1–M3; small company, support complaints'],
+['2','MocDoc','Clinic and hospital suite, quote-only','₹1–3 lakh (estimate)','₹5–15 lakh (estimate)','Broadest vendor-stated features (token display, pharmacy batch and expiry, GST invoices, lab); best reviews; API documents unseen'],
+['3','Insta by Practo, outpatient tier','Hospital-grade HIS with a clinic tier','₹1.2–3 lakh plus unknown set-up (estimate)','₹6–15 lakh plus set-up (estimate)','Choose only if beds are a firm plan; most stable parent company'],
+['4','Practo Ray','Clinic SaaS from the largest vendor','₹12,000–60,000 (third-party)','₹0.6–3 lakh','Cheap and ABDM M1–M3, but its API is partner-only, so booking runs through Practo, not the hospital\'s site'],
+['5','Healthray','Clinic SaaS with published prices','₹36,000–96,000','₹1.8–4.8 lakh','Budget option; ABDM M1 and M2 only; no API evidence'],
+['6','Clinicea','Clinic SaaS priced in US dollars','₹3.5–4.8 lakh','₹17.6–24 lakh','The only other documented booking API, at three to four times Eka\'s price'],
+['7','eSushrut@Clinic','Government light clinic system','₹7,200–9,600','₹36,000–48,000','Price floor; built for small clinics; module depth unproven'],
+['8','Marley Health','Open source on ERPNext','₹20,000–43,000 hosting','₹1.0–2.2 lakh hosting','The developer becomes the vendor, with uptime, security and ABDM registration to carry'],
+['9','Quote B','Custom appointment, patient-database and billing build','₹7.1 lakh','₹11.9 lakh','Not a clinical system; two-person dependency'],
+['10','Quote A','Custom outpatient system build','₹24.1 lakh','₹36.6 lakh','Price, scope gaps, no track record shown']
+],'stack wide');
+
+$('t-trust').innerHTML=table(['Proxy','Who leads','Evidence'],[
+['Financial stability','Practo','First full-year operating profit in FY25 on revenue of ₹234 crore; claims Ray is used by more than 10,000 clinics'],
+['Reviews','MocDoc','4.9 out of 5 from 44 Capterra reviews; claims more than 1,500 institutions'],
+['Doctor-app ratings','Mixed','Practo Pro 3.7 from about 7,600 reviews; MocDoc 4.3 from 134; no rating captured for Eka\'s doctor app'],
+['ABDM standing','Eka Care','Named by the National Health Authority among top performers under its incentive scheme in 2023'],
+['Company size risk','Eka Care is smallest','About US$3 million annual revenue in late 2025; last disclosed funding round in 2022; few reviews, some citing unresponsive support']
+]);
+
+const fitHeads=['Need','Eka Care Clinic Pro','MocDoc','Practo Ray','Healthray','Quote A','Quote B'];
+$('t-fit').innerHTML=table(fitHeads,[
+['Booking from the hospital\'s own website','✓ API (confirmed)','partial (API claimed, documents unseen)','partial (Practo widget only)','unknown','✓','✓'],
+['Token and queue','✓ (token field confirmed)','✓','unknown','unknown','✓','✗'],
+['TV token display','unknown','✓','unknown','unknown','✓ (hardware extra)','✗'],
+['EMR and e-prescription','✓','✓','✓','✓','✓','✗'],
+['Billing','✓','✓','✓','✓','✗','✓'],
+['GST invoices','unknown','✓','unknown','unknown','✗','✓'],
+['Pharmacy stock with batch and expiry','partial (paid add-on)','✓','partial (inventory only)','✓','✗ (integration only)','✗'],
+['Lab orders and reports','partial (add-on)','✓','unknown','✓','partial (reports only)','✗'],
+['WhatsApp messages','✓ (may be a paid add-on)','✓','unknown (SMS stated)','unknown','✓ (charges extra)','partial (notifications only)'],
+['Online payment','✓ (payment link confirmed)','✓ (gateway unnamed)','✓','unknown','✓','✗'],
+['ABDM','✓ M1–M3','partial (vendor claim)','✓ M1–M3','partial (M1, M2)','✗','✗'],
+['Consultant revenue-share payouts','partial (doctor-wise analytics)','unknown','unknown','unknown','unknown','unknown']
+],'stack wide');
+
+$('t-abdm').innerHTML=table(['Product','ABDM milestones on the NHA integrator list','NABH clinic-software certification','Still to verify'],[
+['Eka Care','M1, M2, M3 (entry dated 19 May 2023)','Listing page exists; a market report says an Advanced certificate was issued in March–April 2026','NABH certificate number and validity; live on current ABDM version'],
+['MocDoc','Not in the excerpts retrieved; the vendor claims milestone certification','Listed with certificate DH-CMS-A-2026-0002, Advanced','ABDM milestone level'],
+['Practo (Ray)','M1, M2, M3 (production key 3 April 2023)','No evidence found','Whether the entry covers Ray and Insta separately'],
+['Healthray','M1, M2 only (production key 20 September 2023)','Vendor\'s own claim only','Certificate number; absence of M3'],
+['eSushrut@Clinic','M1, M2, M3 (C-DAC entry, February 2023)','No evidence found','Private-clinic onboarding route'],
+['Clinicea','Not in the excerpts retrieved','No evidence found','Both'],
+['Marley Health','ABHA functions documented; a conference talk claims M2 and M3; no NHA listing found','None found','The clinic or developer would have to register'],
+['Quote A and Quote B','Not mentioned in either quote','Not applicable','The clinic itself must register and pass a security audit']
+],'stack wide');
+
+$('t-qa').innerHTML=table(['Test','Quote A','Benchmark','Grade'],[
+['Price for the facility size','₹20 lakh one-time for a centre with no beds','Vendor-published band of ₹3–8 lakh for a one-time small-facility build; ₹12–50 lakh and upward is associated with 100–500 bed hospitals. Quote A is 2.5 times the top of the small-facility band',g('Vendor blogs')],
+['Cost per patient visit, year one','About ₹400–535','About ₹17–22 on a ₹1 lakh subscription, over an assumed 300 working days',g('Estimate')],
+['Running cost','₹26,000 a month, ₹3.12 lakh a year','Eka Clinic Pro at ₹1.0 lakh a year. A basic production stack costs about ₹1,800–4,000 a month, or ₹7,000–9,000 with high availability. Development and pre-production add ₹6,700 a month, about ₹4 lakh over five years',g('Estimate')],
+['Queue module','₹3.5 lakh, TV hardware extra','Ready-made clinic token systems with TV display listed at ₹15,000–95,000',g('Seller listings')],
+['WhatsApp module','₹1.75 lakh, provider and message charges extra','Provider plans at ₹1,500–2,800 a month; utility messages at ₹0.115 each',g('Snippet')],
+['Scope','No billing or GST invoicing; pharmacy as integration only; silent on GST, IP, ABDM, uptime, data export, timeline and application maintenance','Every item is standard in the shortlisted SaaS products or in a sound contract',g('Confirmed')]
+],'stack wide');
+
+$('t-qsum').innerHTML=table(['Option','One-time','Monthly','Year 1','5 years','5 years with gaps filled'],[
+['Quote A (Gratsys)','₹20 lakh + ₹1 lakh cloud set-up','₹26,000','₹24.1 lakh','₹36.6 lakh','About ₹50–55 lakh'],
+['Quote B (two-person team)','₹6 lakh','₹10,000 after 30 days','₹7.1 lakh','₹11.9 lakh','About ₹17–22 lakh'],
+['Eka Care Clinic Pro, for comparison','None found','None; billed yearly','₹1.0–1.22 lakh','₹5.0–6.1 lakh','Extra doctor licences not priced']
+]);
+
+$('t-counter').innerHTML=table(['Quote A line','Quoted','Counter-offer','Basis'],[
+['Core system','₹13.25 lakh','₹6–8 lakh, with billing and GST invoicing added to scope','Top of the ₹3–8 lakh vendor-published band for a one-time small-facility build'],
+['Queue management and TV display','₹3.5 lakh','₹0.5–1.0 lakh, or drop and buy off the shelf','Ready-made systems listed at ₹15,000–95,000'],
+['WhatsApp integration','₹1.75 lakh','₹0.75–1.0 lakh','Template set-up and webhook wiring to a provider that charges ₹1,500–2,800 a month'],
+['Pharmacy and payment integration','₹1.5 lakh','₹1.0–1.5 lakh, only if it includes pharmacy stock with batch, expiry and H1 register','The quoted line covers integration to a pharmacy system the clinic does not have'],
+['Cloud set-up fee','₹1 lakh','₹0.25–0.5 lakh','No market benchmark found; a small stack is normally scripted'],
+['One-time total','₹21 lakh','₹8.5–12 lakh','Sum of the lines above'],
+['Monthly charge','₹26,000','₹12,000–15,000','Production cloud at actuals with invoices; development and pre-production switched off after go-live (saves ₹6,700 a month); one retainer covering application fixes and infrastructure'],
+['Year 1','₹24.1 lakh','₹9.9–13.8 lakh',''],
+['5 years','₹36.6 lakh','₹15.7–21 lakh','']
+],'stack wide');
+
+$('t-contract').innerHTML=table(['Clause','What to require','Applies to'],[
+['Price','Year-one and renewal totals in writing: set-up, training, migration, per-doctor and per-staff fees, add-ons, GST, and a cap on renewal increases','All'],
+['Licences','Whether visiting and part-time consultants each need a full licence, and the price of each licence beyond those included','SaaS'],
+['Data ownership and export','Complete export of patients, visits, prescriptions and bills in open formats (CSV or SQL plus files) on demand and at exit, at no charge; retention period after termination','All'],
+['Data location and protection','India-region hosting in writing; a data-processing agreement covering security safeguards, audit logs kept at least a year, and breach notice to the clinic within a fixed number of hours','All'],
+['ABDM and NABH','Current NHA certificate showing M1, M2 and M3; NABH certificate number and validity; help with facility and doctor registry enrolment','All'],
+['API access','Documentation, sandbox, slot and appointment endpoints, webhooks, rate limits and any charge, all named in the order form','SaaS'],
+['Service levels','Uptime target, support hours, response and fix times by severity, a named account manager, on-site training in Chennai','All'],
+['Intellectual property','Written assignment of all project-specific code, designs and documentation on payment of each milestone, with a perpetual licence to background code and a list of open-source components; Indian law has no automatic work-for-hire rule','Custom'],
+['Repository and accounts','Code in a repository the clinic owns from day one; cloud account and domain in the clinic\'s name; build and infrastructure scripts handed over at each milestone','Custom'],
+['Acceptance and payment','Measurable acceptance criteria per module, a defined acceptance period, milestone payments released on written acceptance','Custom'],
+['Warranty and maintenance','At least 90 days of free defect fixes after go-live, separate from a paid maintenance agreement with a monthly cap and a rate card for changes','Custom'],
+['Cloud costs','Billed at actuals with invoices; no development or pre-production charges after go-live','Custom'],
+['Exit','30–60 days of handover support at a pre-agreed rate; termination rights','All']
+]);
+
+$('t-ask').innerHTML=table(['Area','Ask for'],[
+['Queue','Live demonstration of token issue, room-wise calling and the TV display'],
+['Consultants','Revenue-share and payout reports per consultant; room-wise scheduling across floors'],
+['Billing','Exempt bill for consultations and GST invoice for pharmacy; package billing'],
+['Pharmacy','Batch and expiry tracking, reorder alerts, Schedule H1 register'],
+['Lab','Which lab chains have a working two-way interface, and how outsourced reports reach the patient record'],
+['WhatsApp','Whether it is the official Business API on the clinic\'s own number, which provider, the monthly fee, and who pays Meta\'s per-message charge'],
+['Payments','Whether the clinic\'s own Razorpay account can be used, and how a website payment is recorded against the appointment'],
+['References','Two or three multi-specialty outpatient customers in Chennai to call'],
+['Growth','Cost and process of adding inpatient modules later']
+]);
+
+$('t-plan').innerHTML=table(['Days','Client','Web developer'],[
+['1–5','Pause both custom quotes without rejecting them. Fix the facts that drive price: number of consultants who need logins, whether pharmacy and lab are in-house from opening. Request written quotes from Eka Care and MocDoc, and one from Practo for price leverage','Create an Eka developer client and test the slots and appointment endpoints on the sandbox; email Eka the four open API questions; ask MocDoc for its API document'],
+['6–12','Sit through demos using the question table as a scoring sheet. Call the reference customers. Collect ABDM and NABH certificates','Build a booking prototype against whichever API is available; open the clinic\'s Razorpay account and start its verification; choose a WhatsApp provider'],
+['13–20','Run a real-workflow trial at the front desk with the leading product, inside Eka\'s two-week refund window if Eka leads. Have reception, one consultant and the pharmacist each try a full patient journey','Wire payment confirmation and appointment webhooks; add consent notice, privacy and refund pages; test double-booking and failed-payment cases'],
+['21–30','Choose. Negotiate against the contract checklist and sign. Register the facility and doctors on the ABDM registries with the vendor\'s help. Train staff and load doctor schedules, fees and pharmacy stock','Launch the booking page, connect Google\'s "Book Online" button, and run a dry day with test patients before opening']
+]);
+
+$('t-grades').innerHTML=table(['Grade','Meaning','What carries it'],[
+['Confirmed','The source was read in full','The figures in the client\'s two quote documents; Eka Care\'s API endpoints, webhooks and SDK packages'],
+['Snippet','Read from a search-result summary of the cited page','Eka, Healthray and Clinicea prices; all feature claims for MocDoc, Healthray and Eka\'s plan; ABDM and NABH entries'],
+['Third-party','Written by a listing site, the press or a competitor','Practo Ray, Insta and eSushrut@Clinic prices; review scores and app ratings; custom-build cost bands'],
+['Estimate','Arithmetic or judgement built on the above','MocDoc cost; per-visit cost; "with gaps filled" totals; cloud cost; every counter-offer figure']
+]);
+
+const src=[
+['Eka Care API spec (read in full)','https://github.com/eka-care/eka-docs/blob/main/api-reference/doc-tool/doc-tool.yaml'],
+['Eka Care: get slots','https://github.com/eka-care/eka-docs/blob/main/api-sdk/emr/appointment-api/get-slots.mdx'],
+['Eka Care: book appointment','https://github.com/eka-care/eka-docs/blob/main/api-sdk/emr/appointment-api/book-appointment-slot.mdx'],
+['Eka Care: webhooks spec','https://github.com/eka-care/eka-docs/blob/main/api-reference/doc-tool/post_webhooks/post_webhook.yaml'],
+['Eka Care plan pricing','https://www.eka.care/practice-management/plan-pricing'],
+['Healthray pricing','https://healthray.com/pricing/'],
+['MocDoc external integration','https://mocdoc.com/util/external-integration'],
+['MocDoc reviews on Capterra','https://www.capterra.com/p/161290/MocDoc-HMS/reviews/'],
+['Clinicea pricing','https://clinicea.com/pricing'],
+['Insta pricing on Capterra','https://www.capterra.com/p/130501/Insta-HMS/pricing/'],
+['eSushrut@Clinic launch (PIB)','https://pib.gov.in/PressReleasePage.aspx?PRID=2278996'],
+['Marley Health on Frappe Cloud','https://cloud.frappe.io/marketplace/apps/marley_health'],
+['ABDM integrator list','https://sandbox.abdm.gov.in/applications/Integrators/production_approved'],
+['NABH clinic management system standards','https://nabh.co/programmes/digital-health-standards-for-clinic-management-system/'],
+['NABH MocDoc listing','https://nabh.co/software/mocdoc/'],
+['Hospital software cost guide (CodingClave, vendor-authored)','https://codingclave.com/guides/hospital-management-software-cost-india-2026'],
+['Hospital software cost guide (OneCity, vendor-authored)','https://onecity.co.in/blog/hospital-management-software-cost-india/'],
+['Clinic token software listing (IndiaMART)','https://m.indiamart.com/proddetail/clinic-smart-token-queue-management-software-2852943365612.html'],
+['WhatsApp pricing (Meta)','https://developers.facebook.com/docs/whatsapp/pricing'],
+['Razorpay pricing explained','https://razorpay.com/blog/razorpay-payment-gateway-pricing-explained/'],
+['Cloudflare D1 data location','https://developers.cloudflare.com/d1/configuration/data-location/'],
+['NMC circular on ABDM registration','https://nmc.org.in/whats-new/download/950'],
+['Data protection rules timeline (YourStory)','https://yourstory.com/2025/11/digital-personal-data-protection-dpdp-rules-2025-rollout-over-18-months'],
+['Practo FY25 results (YourStory)','https://yourstory.com/2025/08/practo-turns-profitable-fy25-expand-global-footprint'],
+['Google appointment booking for providers','https://health.google/consumers/search/appointment-availability/register/']
+];
+$('src').innerHTML=src.map(([t,u])=>`<div><a href="${u}">${t}</a></div>`).join('');
+
+const btn=$('copy');
+btn.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('endpoints').textContent);btn.textContent='Copied'}
+  catch(e){btn.textContent='Copy failed: select the text instead'}
+  setTimeout(()=>{btn.textContent='Copy'},2500);
+});
+}
+</script>
+</body>
+</html>
